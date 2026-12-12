@@ -1,17 +1,10 @@
 # uas-machine-learning-241011401508
 
-# Tugas Praktikum Machine Learning: Unsupervised Learning & Reinforcement Learning
-
 ## Identitas Mahasiswa
 * **Nama:** Alya Anjani Kasra
 * **NIM:** 241011401508
 * **Kelas:** 05TPLM001
 * **Mata Kuliah:** Machine Learning 
-
-
-
-## Deskripsi Proyek
-Repositori ini berisi implementasi mandiri (*from scratch*) menggunakan `NumPy` dan `Pandas` untuk algoritma **Unsupervised Learning** (*K-Means Clustering* & *Principal Component Analysis*) serta **Reinforcement Learning** (*Q-Learning*), beserta validasi perbandingannya terhadap pustaka `scikit-learn`.
 
 ### Struktur Direktori
 ```text
